@@ -1,0 +1,436 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+.bord{
+    border: 1.25px solid transparent;
+}
+
+.bord:hover{
+    border: 1.25px solid white;
+}
+
+/* .main-header */
+.main-header{
+    height: 60px;
+    background-color: #0f1111;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+}
+
+.amazonlogo{
+    border: 2px solid black;
+    width: 114px;
+    height: 40px;
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    background-color: transparent; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 55px;
+}
+
+.delivery{
+    margin: 5px 2px 5px 0px;
+    padding: 0px 2px;
+    color: #d6d6d6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 88.64px;
+    height: 50px;
+}
+
+.symbol{
+    width: 15px;
+    height: 30px;
+    display: flex;
+    align-items: self-end;
+    font-size: 1.1rem;
+    margin: 6px;
+    color: white;
+}
+.content{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.content1{
+    font-size: x-small;
+    width: 52.64px;
+    height: 14px;
+    color: #cccccc;
+
+}
+
+.content2{
+    width: 52.64px;
+    height: 16px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.search{
+    width: 48%;
+    height: 60px;
+    padding: 10px 4px 10px 3px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.all{
+    width: 40.2px;
+    height: 38px;
+    color: #0f1111;
+    background-color: #fffffff4;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.allHover{
+    background-color: #eaeaea;
+}
+.allHover:hover{
+    background-color: #cccccc;
+}
+.search-input{
+    width: 100%;
+    height: 38px;
+    padding-left: 15px;
+    border: none;
+
+}
+
+.search-symbol{
+    width: 40.31px;
+    height: 38px;
+    color: black;
+    font-size: 1.35rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: orange;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.searchHover{
+    background-color: orange;
+}
+.searchHover:hover{
+    background-color: coral;
+}
+
+.lang{
+    width: 60.38px;
+    height: 55px;
+    margin: 0px 1px;
+    padding: 0px 6px 5px 7px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    padding-top: 5px;
+}
+
+.lang-box{
+    width: 50.38px;
+    height: 15px;
+    background-color: transparent;
+    color: #ffffff;
+}
+.account{
+    height: 50px;
+    padding: 8px 9px 8px 9px;
+    margin: 0px 1px;
+    color: #d6d6d6;
+}
+
+.account-box1{
+    font-size: 0.75rem;
+    color: #ffffff;
+}
+
+.account-box2{
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.return{
+    height: 50px;
+    color: #d6d6d6;
+    padding: 8px 9px 8px 9px;
+    margin: 0px 1px;
+}
+.return-box1{
+    font-size: 0.75rem;
+    color: #ffffff;
+}
+
+.return-box2{
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+.cart{
+    display: flex;
+    width: 84px;
+    height: 50px;
+    display: flex;
+    align-items: flex-end;
+    padding: 0px 8px 9px;
+    color: #d6d6d6;
+}
+
+.cart i{
+    font-size: 1.75rem;
+    color: #ffffff;
+}
+
+.cart p{
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* sub-header */
+.sub-header{
+    height: 39px;
+    background-color: #232f3e;
+    color: #0f1111;
+    padding: 0px 0px 0px 11px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #ffffff;
+}
+
+.menu{
+    width: 58.51px;
+    height: 35.5px;
+    display: flex;
+    align-items: center;
+    padding: 0px 9px 0px 9px;
+}
+
+.sub-menu{
+    width: 60%;
+    height: 39px;
+    margin-left: 70px;
+    display: flex;
+    justify-content: space-around;
+}
+.sub-menu a{
+    height: 37.5px;
+    text-decoration: none;
+    color: #ffffff;  
+    font-size: 1rem; 
+    border: 1.25px solid transparent;
+    padding: 10px 5px 10px 5px;
+}
+
+.sub-menu a:hover{
+    border: 1.25px solid white;
+}
+
+.image{
+    width: 400px;
+    height: 39px;
+    background-image: url(diwali-banner.jpeg);
+    background-size: cover;
+}
+
+/* main content start */
+.bigposter{
+    width: 100%;
+    height: 400px;
+    background-image: url(amazonbanner.jpg);
+    background-size: cover;
+}
+
+/* --------------------------------------------------------------------------------- */
+main{
+    background-color: #eaeaea;
+    padding-bottom: 8.5px;
+}
+.main-container-1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: space;
+    position: relative;
+    flex-wrap: wrap;
+    bottom: 79px;
+}
+
+.main-container-2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    flex-wrap: wrap;
+    bottom: 35px;
+} 
+.container-01{
+    width: 315.4px;
+    height: 420px;
+    padding: 20px 0px 15px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    
+}
+
+.heading{
+    width: 275.46px;
+    height: 54.6px;
+}
+.container-01-body{
+    width: 315.46px;
+    height: 276.4px;
+    margin: 0px 0px 44px;
+    padding: 0px 20px;
+    background-color: #ffffff;
+}
+
+.row1-1{
+    width: 273.86px;
+    height: 125.2px;
+    display: flex;
+    justify-content: space-around;
+    color: #0f1111;
+    gap: 15.5px;
+    margin-top: 10px;
+
+}
+.row1-1 a{
+    text-decoration: none;
+    color: #0f1111;
+}
+.photo-11{
+    width: 130.84px;
+    height: 100.5px;
+    background-image: url(box-11.jpg);
+    background-size: cover;
+}
+.photo-12{
+    width: 130.84px;
+    height: 100.5px;
+    background-image: url(box12.jpg);
+    background-size: cover;
+
+}
+
+.row2-1{
+    width: 273.86px;
+    height: 125.2px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 15.5px;
+    margin-top: 10px;
+    position: relative;
+    top: 5px;
+}
+.row2-1 a{
+    text-decoration: none;
+    color: #0f1111;
+}
+.photo-21{
+    width: 130.84px;
+    height: 100.5px;
+    background-image: url(box13.jpg);
+    background-size: cover;
+    color: #0f1111;
+}
+.photo-22{
+    width: 130.84px;
+    height: 100.5px;
+    background-image: url(box14.jpg);
+    background-size: cover;
+    color: #0f1111;
+}
+
+.link-1 a{
+    width: 275.46px;
+    height: 16.9px;
+    text-decoration: none;
+    display: flex;
+    align-self: flex-start;
+    position: relative;
+    bottom: 5px;
+}
+
+/* footer */
+.foot1{
+    background-color: #36495f;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    height: 60px;
+}
+.foot2{
+    background-color: #243140;
+    display: flex;
+    justify-content: space-evenly;
+    height: 420px;
+}
+
+.foot2 p{
+    color: #ffffff;
+    margin-top: 35px;
+}
+
+.foot2 ul{
+    color: #817f7f;
+    list-style-type: none;
+    margin-top: 10px;
+}
+
+li{
+    line-height: 1.5;
+}
+
+.foot3{
+    background-color: #1b2530;
+    height: 60px;
+}
+.line1{
+    display: flex;
+    justify-content: center;
+    padding: 10px 0px 3px 0px;
+}
+.line1 a{
+    color: whitesmoke;
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.79rem;
+    
+}
+.line2{
+    display: flex;
+    justify-content: center;
+}
+.line2 a{
+    color: whitesmoke;
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.79rem;
+    padding-bottom: 3px;
+}
+
+.line2 i{
+    color: whitesmoke;
+    font-size: 0.67rem;
+    position: relative;
+    top: 5px;
+}
